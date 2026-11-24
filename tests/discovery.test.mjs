@@ -22,7 +22,8 @@ test("sitemap lists only the active live pages", () => {
     "https://wpatent.com/poc-and-provisional.htm",
     "https://wpatent.com/draw-first-write-second.htm",
     "https://wpatent.com/disclose-before-filing.htm",
-    "https://wpatent.com/do-investors-care-about-patents.htm"
+    "https://wpatent.com/do-investors-care-about-patents.htm",
+    "https://wpatent.com/ai-confidentiality-check.htm"
   ]) {
     assert.match(sitemap, new RegExp(url.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   }

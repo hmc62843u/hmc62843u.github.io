@@ -12,7 +12,8 @@ const pages = [
   "poc-and-provisional.htm",
   "draw-first-write-second.htm",
   "disclose-before-filing.htm",
-  "do-investors-care-about-patents.htm"
+  "do-investors-care-about-patents.htm",
+  "ai-confidentiality-check.htm"
 ];
 
 function read(page) {
