@@ -98,7 +98,7 @@
     },
     "mainEntityOfPage": "https://wpatent.com/ai-confidentiality-check.htm",
     "datePublished": "2026-11-24",
-    "dateModified": "2026-11-24"
+    "dateModified": "2026-12-09"
   }
   </script>
   <script data-goatcounter="https://3046cam.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -150,6 +150,7 @@
         <li><strong>Trust only a full run after the last change.</strong> Rerun every test after the final edit, and read the result, not a summary of it.</li>
       </ol>
       <p>Some things code can't reasonably catch, such as a description with no keyword in it. Write those down as a person's job, and name who does the final review.</p>
+      <p>One more limit. A check that reads text and blocks what looks risky is a filter, not a wall. If the AI assistant that runs it also reads outside content, such as emails, web pages or files from others, that content can steer the assistant. Security researchers call this indirect prompt injection, and the <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">OWASP list of risks for AI applications</a> says "it is unclear if there are fool-proof methods of prevention" (LLM01, 2025). Its advice includes giving a model only the access it needs. For an unfiled invention, we recommend keeping the confidential files out of reach of any assistant that reads outside content.</p>
       <p>I now use these three steps, as a trial, whenever I change one of my own checks. For step 3, a small script runs the full tests before any change can be pushed, so a stale "all passed" can't slip through.</p>
 
       <h2>When this is worth the effort</h2>
