@@ -14,7 +14,8 @@ const pages = [
   "disclose-before-filing.htm",
   "do-investors-care-about-patents.htm",
   "ai-confidentiality-check.htm",
-  "patent-application-public-reading.htm"
+  "patent-application-public-reading.htm",
+  "ai-assisted-inventions.htm"
 ];
 
 function read(page) {
